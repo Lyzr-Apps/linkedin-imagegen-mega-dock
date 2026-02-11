@@ -1,0 +1,20 @@
+{
+  "workflow_name": "LinkedIn Post Generator",
+  "agents": [
+    {
+      "agent_id": "698bdec8f0601df65d51cb3e",
+      "agent_name": "LinkedIn Post Generator Agent",
+      "agent_type": "image_output",
+      "provider_id": "OpenAI",
+      "model": "openai/gpt-4.1",
+      "capabilities": {
+        "image_generation": true,
+        "file_output": false,
+        "voice": false
+      }
+    }
+  ],
+  "knowledge_bases": [],
+  "schedules": [],
+  "created_at": "2026-02-11T00:00:00Z"
+}

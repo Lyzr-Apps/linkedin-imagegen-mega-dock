@@ -1,0 +1,58 @@
+{
+  "workflow_name": "LinkedIn Post Generator",
+  "workflow_description": "Single-agent workflow that generates engaging LinkedIn post copy with professional images optimized for engagement and virality",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input (Topic & Tone)",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "linkedin_agent",
+      "type": "Agent",
+      "label": "LinkedIn Post Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "698bdec8f0601df65d51cb3e",
+      "agent_name": "LinkedIn Post Generator Agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "LinkedIn Post & Image",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "linkedin_agent"
+    },
+    {
+      "source": "linkedin_agent",
+      "target": "output_node"
+    }
+  ],
+  "agent_details": [
+    {
+      "agent_id": "698bdec8f0601df65d51cb3e",
+      "agent_name": "LinkedIn Post Generator Agent",
+      "agent_type": "single",
+      "provider_id": "OpenAI",
+      "model": "openai/gpt-4.1",
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "capabilities": {
+        "image_output": true,
+        "image_output_config": {
+          "model": "gemini/gemini-3-pro-image-preview",
+          "credential_id": "lyzr_google"
+        },
+        "file_output": false,
+        "voice": false
+      },
+      "tools": [],
+      "managed_agents": []
+    }
+  ]
+}

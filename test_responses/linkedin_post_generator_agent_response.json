@@ -1,0 +1,26 @@
+{
+  "agent_name": "LinkedIn Post Generator Agent",
+  "agent_id": "698bdec8f0601df65d51cb3e",
+  "test_input": "5 lessons I learned from failing my first startup",
+  "response": {
+    "raw_text": "Here's your LinkedIn-ready post (Casual Tone):\n\n---\n\n🚨 I failed my first startup. Here are 5 lessons I wish I knew earlier.\n\n-\n\nFounders rarely talk about failure.\n\nYet mine taught me more than any book, podcast, or MBA.\n\nHere are the 5 lessons that stayed with me:\n\n1️⃣ Validate before you build.\nI spent months perfecting a product nobody wanted. Customer discovery might seem slow, but it's non-negotiable.\n\n2️⃣ Team fit > impressive resumes.\nBrilliance is useless unless it's backed by chemistry, grit, and shared vision. One misaligned co-founder can derail everything.\n\n3️⃣ Cash doesn't solve vision problems.\nRaising money won't fix a flawed product or unclear value prop. Get the fundamentals right first.\n\n4️⃣ Burnout is not a badge of honor.\nRunning on empty led to bad decisions, health scares, and, ultimately, a failed company. Build sustainable work habits early.\n\n5️⃣ Your network is your safety net.\nThe support, advice, and unexpected opportunities from my connections carried me further than any pitch deck.\n\n💡 Failure wasn't the end—it was my launchpad.\n\nWhat did YOUR biggest failure teach you?\nLet's learn from each other👇\n\n#startups #entrepreneurship #failure #leadership #lessonslearned\n\n---\n\nAnd here's a professional image to pair with your post:![Startup founder reflecting before a whiteboard of failed ideas – casual, empathetic, slightly inspirational, LinkedIn-ready office scene](https://url-shortner.studio.lyzr.ai/4d0a9597)\n\nLet me know if you want variations in tone, format, or an alternate image style!",
+    "module_outputs": {
+      "artifact_files": {
+        "image_url": "https://url-shortner.studio.lyzr.ai/4d0a9597",
+        "image_description": "Startup founder reflecting before a whiteboard of failed ideas – casual, empathetic, slightly inspirational, LinkedIn-ready office scene",
+        "image_type": "post_visual"
+      }
+    }
+  },
+  "field_types": {
+    "response.raw_text": "string",
+    "response.module_outputs": "object",
+    "response.module_outputs.artifact_files": "object",
+    "response.module_outputs.artifact_files.image_url": "string",
+    "response.module_outputs.artifact_files.image_description": "string",
+    "response.module_outputs.artifact_files.image_type": "string"
+  },
+  "status": "passed",
+  "notes": "Agent successfully generated a LinkedIn post with thought leadership tone and included image artifact reference. Response returned as raw text with embedded image markdown, not JSON. Post contains 5 lessons structure with hashtags and call-to-action. Image URL extracted from markdown reference.",
+  "timestamp": "2026-02-11T01:45:05.490812"
+}
